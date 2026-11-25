@@ -6,6 +6,51 @@
   },
   "commits": [
     {
+      "sha": "2ce25d0",
+      "sha_full": "2ce25d0efc640f364d1f54cf272b3b2c800ffeba",
+      "message": "Merge pull request #159 from musemvp/codex/cloudflare-deploy-workflow",
+      "message_full": "Merge pull request #159 from musemvp/codex/cloudflare-deploy-workflow\n\nci(cloudflare): Add manual Worker releases",
+      "author": {
+        "name": "尼采般地抒情",
+        "email": "wztlink1013@163.com",
+        "date": "2026-11-24T07:48:45Z",
+        "github_login": "wztlink1013",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
+      },
+      "committed_at": "2026-11-24T07:48:45Z",
+      "url": "https://github.com/musemvp/musemvp/commit/2ce25d0efc640f364d1f54cf272b3b2c800ffeba"
+    },
+    {
+      "sha": "88b33db",
+      "sha_full": "88b33dbfce06240e076dd9e85775c63d4f9a9a39",
+      "message": "📝 docs(cloudflare): Document both release paths",
+      "message_full": "📝 docs(cloudflare): Document both release paths",
+      "author": {
+        "name": "wztlink1013",
+        "email": "wztlink1013@163.com",
+        "date": "2026-11-24T07:31:40Z",
+        "github_login": "wztlink1013",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
+      },
+      "committed_at": "2026-11-24T07:31:40Z",
+      "url": "https://github.com/musemvp/musemvp/commit/88b33dbfce06240e076dd9e85775c63d4f9a9a39"
+    },
+    {
+      "sha": "271ff3c",
+      "sha_full": "271ff3c22052e0e5965c63ff51a8333704e4e0ef",
+      "message": "👷 ci(cloudflare): Add manual Worker releases",
+      "message_full": "👷 ci(cloudflare): Add manual Worker releases",
+      "author": {
+        "name": "wztlink1013",
+        "email": "wztlink1013@163.com",
+        "date": "2026-11-18T09:04:35Z",
+        "github_login": "wztlink1013",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
+      },
+      "committed_at": "2026-11-18T09:04:35Z",
+      "url": "https://github.com/musemvp/musemvp/commit/271ff3c22052e0e5965c63ff51a8333704e4e0ef"
+    },
+    {
       "sha": "a6bce37",
       "sha_full": "a6bce375025d0cebe762d57eb8270fb87f46c8b5",
       "message": "fix(build): configure SWC for Workers Builds (#158)",
@@ -709,51 +754,6 @@
       },
       "committed_at": "2026-10-07T15:32:57Z",
       "url": "https://github.com/musemvp/musemvp/commit/9f8fe34144ba57ec8f07a14ac178ebe5e38969a1"
-    },
-    {
-      "sha": "2c03ee7",
-      "sha_full": "2c03ee744182298590c5480104628b997ac3e270",
-      "message": "test: add the testing package, coverage floors, and Cloudflare browser project",
-      "message_full": "test: add the testing package, coverage floors, and Cloudflare browser project\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-      "author": {
-        "name": "wztlink1013",
-        "email": "wztlink1013@163.com",
-        "date": "2026-10-07T15:30:46Z",
-        "github_login": "wztlink1013",
-        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
-      },
-      "committed_at": "2026-10-07T15:30:46Z",
-      "url": "https://github.com/musemvp/musemvp/commit/2c03ee744182298590c5480104628b997ac3e270"
-    },
-    {
-      "sha": "48492d3",
-      "sha_full": "48492d33d20d2b32d4c0625ecdf50c813e1fcc67",
-      "message": "refactor: split the Cloudflare app from the Node app",
-      "message_full": "refactor: split the Cloudflare app from the Node app\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-      "author": {
-        "name": "wztlink1013",
-        "email": "wztlink1013@163.com",
-        "date": "2026-10-07T15:26:49Z",
-        "github_login": "wztlink1013",
-        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
-      },
-      "committed_at": "2026-10-07T15:26:49Z",
-      "url": "https://github.com/musemvp/musemvp/commit/48492d33d20d2b32d4c0625ecdf50c813e1fcc67"
-    },
-    {
-      "sha": "3f1644f",
-      "sha_full": "3f1644f62d075121828d3fa884a720ed24255d68",
-      "message": "refactor: move configuration into environment schemas",
-      "message_full": "refactor: move configuration into environment schemas\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-      "author": {
-        "name": "wztlink1013",
-        "email": "wztlink1013@163.com",
-        "date": "2026-10-07T15:17:02Z",
-        "github_login": "wztlink1013",
-        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
-      },
-      "committed_at": "2026-10-07T15:17:02Z",
-      "url": "https://github.com/musemvp/musemvp/commit/3f1644f62d075121828d3fa884a720ed24255d68"
     }
   ]
 }

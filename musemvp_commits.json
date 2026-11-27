@@ -6,6 +6,36 @@
   },
   "commits": [
     {
+      "sha": "64c5ec9",
+      "sha_full": "64c5ec9123aaafbd2ce3a7e45bef13b9efb007e2",
+      "message": "Merge pull request #162 from musemvp/perf/disable-public-prefetch",
+      "message_full": "Merge pull request #162 from musemvp/perf/disable-public-prefetch\n\nperf(cloudflare): Reduce public page CPU",
+      "author": {
+        "name": "尼采般地抒情",
+        "email": "wztlink1013@163.com",
+        "date": "2026-11-26T07:58:59Z",
+        "github_login": "wztlink1013",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
+      },
+      "committed_at": "2026-11-26T07:58:59Z",
+      "url": "https://github.com/musemvp/musemvp/commit/64c5ec9123aaafbd2ce3a7e45bef13b9efb007e2"
+    },
+    {
+      "sha": "3d83f81",
+      "sha_full": "3d83f81a0a515c755de9f20105265acb1cedfa0b",
+      "message": "perf(cloudflare): Reduce public page CPU",
+      "message_full": "perf(cloudflare): Reduce public page CPU\n\nDisable automatic link prefetch on public pages and serve prerendered responses from the OpenNext static assets cache. Cover localized navigation in Playwright and populate the cache before CI previews.\n\nAssisted-by: Cindy (https://cindy.app)",
+      "author": {
+        "name": "wztlink1013",
+        "email": "wztlink1013@163.com",
+        "date": "2026-11-26T07:50:20Z",
+        "github_login": "wztlink1013",
+        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
+      },
+      "committed_at": "2026-11-26T07:50:20Z",
+      "url": "https://github.com/musemvp/musemvp/commit/3d83f81a0a515c755de9f20105265acb1cedfa0b"
+    },
+    {
       "sha": "2ce25d0",
       "sha_full": "2ce25d0efc640f364d1f54cf272b3b2c800ffeba",
       "message": "Merge pull request #159 from musemvp/codex/cloudflare-deploy-workflow",
@@ -724,36 +754,6 @@
       },
       "committed_at": "2026-10-07T15:37:46Z",
       "url": "https://github.com/musemvp/musemvp/commit/1ab8134ce71ef865cb6dceaf62aee4508a1d56eb"
-    },
-    {
-      "sha": "bc1c6e3",
-      "sha_full": "bc1c6e3f3aa76be1bb6f756e5325b24fc7082939",
-      "message": "ci: run turbo workspace, type, coverage, parity, and app builds",
-      "message_full": "ci: run turbo workspace, type, coverage, parity, and app builds\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-      "author": {
-        "name": "wztlink1013",
-        "email": "wztlink1013@163.com",
-        "date": "2026-10-07T15:35:51Z",
-        "github_login": "wztlink1013",
-        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
-      },
-      "committed_at": "2026-10-07T15:35:51Z",
-      "url": "https://github.com/musemvp/musemvp/commit/bc1c6e3f3aa76be1bb6f756e5325b24fc7082939"
-    },
-    {
-      "sha": "9f8fe34",
-      "sha_full": "9f8fe34144ba57ec8f07a14ac178ebe5e38969a1",
-      "message": "feat: add muse:init, muse:doctor, and local Postgres compose",
-      "message_full": "feat: add muse:init, muse:doctor, and local Postgres compose\n\nCo-authored-by: Cursor <cursoragent@cursor.com>",
-      "author": {
-        "name": "wztlink1013",
-        "email": "wztlink1013@163.com",
-        "date": "2026-10-07T15:32:57Z",
-        "github_login": "wztlink1013",
-        "avatar_url": "https://avatars.githubusercontent.com/u/50895943?v=4"
-      },
-      "committed_at": "2026-10-07T15:32:57Z",
-      "url": "https://github.com/musemvp/musemvp/commit/9f8fe34144ba57ec8f07a14ac178ebe5e38969a1"
     }
   ]
 }
